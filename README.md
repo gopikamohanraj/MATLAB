@@ -6,7 +6,7 @@ Exploring MATLAB, strengthening my programming fundamentals, and documenting my 
 ## BIT Open Hiring Challenges
 ### Domain 1 - AI & Data Intelligence
 
-**Student Name:** Yasini SV  
+**Student Name:** GOPIKA M J 
 **Department:** Electronics and Communication Engineering  
 **Week:** 1
 
